@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Викторины (15 заездов) — GARAGE QUIZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__badge">GQ</span>
+        <span class="logo__text">GARAGE<span class="accent">.</span>QUIZ</span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="quizzes.html" class="nav__link active">Викторины</a>
+        <a href="articles.html" class="nav__link">Статьи</a>
+        <a href="about.html" class="nav__link">О нас</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#quizCatalog" class="btn btn--primary btn--sm">Выбрать тест</a>
+        <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="tag-pill">🏁 15 ЗАЕЗДОВ • 75 ВОПРОСОВ</span>
+        <h1 class="page-hero__title">АВТОМОБИЛЬНЫЕ <span class="accent">ВИКТОРИНЫ</span></h1>
+        <p class="page-hero__desc">Все 15 квизов на месте: от JDM и масл-каров до Формулы-1, советской классики и уличного тюнинга. Выбирай категорию и жми газ.</p>
+      </div>
+    </section>
+
+    <section class="section" id="quizCatalog">
+      <div class="container">
+        <!-- Фильтры -->
+        <div class="filter-bar" id="quizFilters">
+          <button class="filter-btn active" data-filter="all">Все заезды (15)</button>
+          <button class="filter-btn" data-filter="jdm">JDM & Тюнинг (3)</button>
+          <button class="filter-btn" data-filter="euro">Европа (3)</button>
+          <button class="filter-btn" data-filter="muscle">Америка (3)</button>
+          <button class="filter-btn" data-filter="motorsport">Автоспорт (3)</button>
+          <button class="filter-btn" data-filter="general">Общие и техника (3)</button>
+        </div>
+
+        <!-- Сетка викторин (заполняется из js/main.js) -->
+        <div class="cards-grid" id="quizGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальное окно прохождения квиза -->
+  <div class="modal" id="quizModal" aria-hidden="true">
+    <div class="modal__overlay" id="closeQuizOverlay"></div>
+    <div class="modal__box brutal-card">
+      <div class="modal__header">
+        <span class="badge badge--lime" id="quizModalBadge">КВИЗ</span>
+        <button class="modal__close" id="closeQuizBtn" aria-label="Закрыть">✕</button>
+      </div>
+
+      <!-- Экран вопроса -->
+      <div id="quizPlayArea">
+        <div class="quiz-progress">
+          <div class="quiz-progress__info">
+            <span id="quizStepText">Вопрос 1 из 5</span>
+            <span id="quizScoreLive">Очки: 0</span>
+          </div>
+          <div class="quiz-progress__bar">
+            <div class="quiz-progress__fill" id="quizProgressFill"></div>
+          </div>
+        </div>
+
+        <h2 class="quiz-question" id="quizQuestionText">Текст вопроса</h2>
+        <div class="quiz-options" id="quizOptionsList"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+        <button class="btn btn--primary btn--full hidden" id="nextQuestionBtn">Следующий вопрос →</button>
+      </div>
+
+      <!-- Экран финала -->
+      <div id="quizResultArea" class="hidden">
+        <div class="quiz-result">
+          <span class="tag-pill" id="resultRankBadge">ТВОЙ РАНГ</span>
+          <h2 class="quiz-result__score" id="resultScoreTitle">5 / 5</h2>
+          <h3 id="resultRankTitle">КОРОЛЬ ТРЕКА</h3>
+          <p id="resultRankDesc">Описание результата</p>
+          <div class="quiz-result__actions">
+            <button class="btn btn--primary" id="restartQuizBtn">Пройти еще раз ↻</button>
+            <button class="btn btn--outline" id="finishCloseBtn">К другим квизам</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo__badge">GQ</span>
+          <span class="logo__text">GARAGE<span class="accent">.</span>QUIZ</span>
+        </a>
+        <p class="footer__desc">Уличный автоклуб и платформа дерзких викторин для тех, кто живет на высоких оборотах.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Навигация</h4>
+        <a href="index.html">Главная</a>
+        <a href="quizzes.html">Викторины</a>
+        <a href="articles.html">Статьи</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+      <div class="footer__links">
+        <h4>Комьюнити</h4>
+        <a href="contacts.html">Telegram-канал</a>
+        <a href="contacts.html">YouTube-шоу</a>
+        <a href="contacts.html">Предложить свой квиз</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 GARAGE.QUIZ — Все права защищены.</span>
+      <span>Сделано с запахом 100-го бензина.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

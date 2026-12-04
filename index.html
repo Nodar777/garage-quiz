@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GARAGE QUIZ — Автомобильные викторины без тормозов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__badge">GQ</span>
+        <span class="logo__text">GARAGE<span class="accent">.</span>QUIZ</span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link active">Главная</a>
+        <a href="quizzes.html" class="nav__link">Викторины</a>
+        <a href="articles.html" class="nav__link">Статьи</a>
+        <a href="about.html" class="nav__link">О нас</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="quizzes.html" class="btn btn--primary btn--sm">Гонять тест</a>
+        <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Главный экран -->
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="tag-pill">🔥 ПРОВЕРЬ СВОЙ ОКТАНОВЫЙ УРОВЕНЬ</div>
+          <h1 class="hero__title">
+            НЕ ПРОСТО ТАЧКИ.<br>
+            <span class="text-stroke">ЧИСТЫЙ</span> <span class="accent-bg">АДРЕНАЛИН</span>
+          </h1>
+          <p class="hero__desc">
+            Узнаешь Skyline R34 по звуку выхлопа или отличишь карбюратор от инжектора с закрытыми глазами? Залетай в наши викторины и докажи, что ты не пассажир.
+          </p>
+          <div class="hero__btns">
+            <a href="quizzes.html" class="btn btn--primary">Начать викторину ⚡</a>
+            <a href="articles.html" class="btn btn--outline">Читать разборы</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat-box">
+              <span class="stat-box__num" data-target="15">0</span>+
+              <span class="stat-box__label">Жестких квизов</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__num" data-target="4800">0</span>+
+              <span class="stat-box__label">Петролхедов в игре</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-box__num" data-target="99">0</span>%
+              <span class="stat-box__label">Бензина в крови</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="brutal-card hero-card">
+            <div class="hero-card__top">
+              <span class="badge badge--hot">ТОП НЕДЕЛИ</span>
+              <span class="hero-card__id">#001</span>
+            </div>
+            <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=900&q=80" alt="Спорткар ночью" class="hero-card__img">
+            <div class="hero-card__body">
+              <h3>ЛЕГЕНДЫ JDM 90-Х</h3>
+              <p>Только для тех, кто знает разницу между RB26 и 2JZ.</p>
+              <a href="quizzes.html?quiz=jdm" class="btn btn--primary btn--full">Пройти за 2 минуты →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>TURBO BOOST • JDM LEGENDS • V8 MUSCLE • GERMAN ENGINEERING • RALLY MONSTERS • DRIFT CULTURE • </span>
+        <span>TURBO BOOST • JDM LEGENDS • V8 MUSCLE • GERMAN ENGINEERING • RALLY MONSTERS • DRIFT CULTURE • </span>
+      </div>
+    </div>
+
+    <!-- Популярные викторины -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="section__sub">// ВЫБИРАЙ ТРАССУ</span>
+            <h2 class="section__title">ГОРЯЧИЕ ВИКТОРИНЫ</h2>
+          </div>
+          <a href="quizzes.html" class="btn btn--outline">Все викторины →</a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="brutal-card quiz-preview reveal">
+            <div class="quiz-preview__media">
+              <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80" alt="BMW M3">
+              <span class="badge badge--lime">СРЕДНИЙ</span>
+            </div>
+            <div class="quiz-preview__content">
+              <span class="quiz-preview__cat">НЕМЕЦКИЙ АВТОПРОМ</span>
+              <h3>Угадай кузов BMW по деталям</h3>
+              <p>E30, E46, F80 или G80? Проверим, насколько хорошо ты шаришь за баварцев.</p>
+              <a href="quizzes.html?quiz=bmw" class="btn btn--primary btn--full">Запустить тест</a>
+            </div>
+          </article>
+
+          <article class="brutal-card quiz-preview reveal">
+            <div class="quiz-preview__media">
+              <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Chevrolet Camaro">
+              <span class="badge badge--hot">ХАРДКОР</span>
+            </div>
+            <div class="quiz-preview__content">
+              <span class="quiz-preview__cat">АМЕРИКАНСКАЯ КЛАССИКА</span>
+              <h3>Масл-кары золотой эпохи</h3>
+              <p>Hemi, Big Block и рев V8. Сможешь набрать 5 из 5 без единой ошибки?</p>
+              <a href="quizzes.html?quiz=muscle" class="btn btn--primary btn--full">Запустить тест</a>
+            </div>
+          </article>
+
+          <article class="brutal-card quiz-preview reveal">
+            <div class="quiz-preview__media">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Porsche 911">
+              <span class="badge badge--white">ЛАЙТ</span>
+            </div>
+            <div class="quiz-preview__content">
+              <span class="quiz-preview__cat">МИРОВОЙ АВТОПРОМ</span>
+              <h3>Логотипы и факты автобрендов</h3>
+              <p>Разминка перед заездом: история значков, странные рекорды и секреты заводов.</p>
+              <a href="quizzes.html?quiz=brands" class="btn btn--primary btn--full">Запустить тест</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Свежие статьи -->
+    <section class="section section--dark-alt">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="section__sub">// БОРТОВОЙ ЖУРНАЛ</span>
+            <h2 class="section__title">ЧИТАЙ ПЕРЕД ЗАЕЗДОМ</h2>
+          </div>
+          <a href="articles.html" class="btn btn--outline">Все статьи →</a>
+        </div>
+
+        <div class="articles-row">
+          <article class="brutal-card article-card reveal">
+            <div class="article-card__meta">
+              <span class="badge badge--lime">ТЕХНИКА</span>
+              <span>5 мин чтения</span>
+            </div>
+            <h3>Почему 2JZ-GTE стал королем тюнинга и держит 1000+ сил</h3>
+            <p>Разбираем чугунный блок, запас прочности и причины, по которым этот мотор до сих пор в топе.</p>
+            <a href="articles.html" class="link-arrow">Читать полностью →</a>
+          </article>
+
+          <article class="brutal-card article-card reveal">
+            <div class="article-card__meta">
+              <span class="badge badge--hot">ИСТОРИЯ</span>
+              <span>7 мин чтения</span>
+            </div>
+            <h3>Группа B в ралли: слишком быстрые, чтобы существовать</h3>
+            <p>Как полноприводные монстры мощностью 600 сил навсегда изменили автоспорт в 80-х.</p>
+            <a href="articles.html" class="link-arrow">Читать полностью →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Баннер -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner__text">
+            <h2>ГОТОВ ПОКАЗАТЬ СВОЙ УРОВЕНЬ?</h2>
+            <p>Никакой регистрации и скучных анкет. Выбирай квиз, жми газ в пол и делись результатом.</p>
+          </div>
+          <a href="quizzes.html" class="btn btn--dark">ПОГНАЛИ В КВИЗЫ 🚀</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo__badge">GQ</span>
+          <span class="logo__text">GARAGE<span class="accent">.</span>QUIZ</span>
+        </a>
+        <p class="footer__desc">Уличный автоклуб и платформа дерзких викторин для тех, кто живет на высоких оборотах.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Навигация</h4>
+        <a href="index.html">Главная</a>
+        <a href="quizzes.html">Викторины</a>
+        <a href="articles.html">Статьи</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+
+      <div class="footer__links">
+        <h4>Комьюнити</h4>
+        <a href="contacts.html">Telegram-канал</a>
+        <a href="contacts.html">YouTube-шоу</a>
+        <a href="contacts.html">Предложить свой квиз</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 GARAGE.QUIZ — Все права защищены.</span>
+      <span>Сделано с запахом 100-го бензина.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — GARAGE QUIZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__badge">GQ</span>
+        <span class="logo__text">GARAGE<span class="accent">.</span>QUIZ</span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="quizzes.html" class="nav__link">Викторины</a>
+        <a href="articles.html" class="nav__link">Статьи</a>
+        <a href="about.html" class="nav__link">О нас</a>
+        <a href="contacts.html" class="nav__link active">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="quizzes.html" class="btn btn--primary btn--sm">Гонять тест</a>
+        <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="tag-pill">📡 ПРЯМАЯ СВЯЗЬ</span>
+        <h1 class="page-hero__title">ЗАЛЕТАЙ В <span class="accent">ГАРАЖ</span></h1>
+        <p class="page-hero__desc">Есть идея для новой викторины, нашел неточность в вопросе или хочешь коллабу? Пиши напрямую.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contacts-grid">
+        <!-- Форма обратной связи -->
+        <div class="brutal-card contact-form-box reveal">
+          <h2>ОТПРАВИТЬ СООБЩЕНИЕ</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="userName">Твой ник или имя *</label>
+              <input type="text" id="userName" placeholder="Например: DriftKing_99" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Email или Telegram *</label>
+              <input type="text" id="userEmail" placeholder="@username или mail@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userTopic">Тема обращения</label>
+              <select id="userTopic">
+                <option value="quiz">Предложить свой квиз</option>
+                <option value="collab">Реклама и коллаборация</option>
+                <option value="bug">Сообщить об ошибке в тесте</option>
+                <option value="other">Просто респектнуть команде</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage">Сообщение *</label>
+              <textarea id="userMessage" rows="4" placeholder="Распиши идею или вопросы для викторины..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Отправить в гараж 🚀</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+
+        <!-- Контакты + FAQ -->
+        <div class="contacts-side reveal">
+          <div class="brutal-card info-box">
+            <h3>НАШИ ТОЧКИ СВЯЗИ</h3>
+            <p><strong>Почта редакции:</strong> crew@garagequiz.ru</p>
+            <p><strong>Telegram-чат:</strong> @garage_quiz_club</p>
+            <p><strong>Локация:</strong> Москва, дизайн-завод / Бокс №7</p>
+          </div>
+
+          <div class="brutal-card faq-box">
+            <h3>ЧАСТЫЕ ВОПРОСЫ (FAQ)</h3>
+            <div class="faq-item">
+              <button class="faq-question">Нужна ли регистрация для прохождения тестов? <span>+</span></button>
+              <div class="faq-answer">Нет! Все викторины доступны мгновенно и бесплатно. Выбираешь тему и сразу стартуешь.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Можно ли прислать свою викторину? <span>+</span></button>
+              <div class="faq-answer">Да, заполни форму слева, укажи 5–10 вопросов с вариантами ответов, и мы опубликуем квиз с указанием твоего ника.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Как часто выходят новые тесты? <span>+</span></button>
+              <div class="faq-answer">Каждую пятницу добавляем свежий заезд и новую статью в бортовой журнал.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo__badge">GQ</span>
+          <span class="logo__text">GARAGE<span class="accent">.</span>QUIZ</span>
+        </a>
+        <p class="footer__desc">Уличный автоклуб и платформа дерзких викторин для тех, кто живет на высоких оборотах.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Навигация</h4>
+        <a href="index.html">Главная</a>
+        <a href="quizzes.html">Викторины</a>
+        <a href="articles.html">Статьи</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+      <div class="footer__links">
+        <h4>Комьюнити</h4>
+        <a href="contacts.html">Telegram-канал</a>
+        <a href="contacts.html">YouTube-шоу</a>
+        <a href="contacts.html">Предложить свой квиз</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 GARAGE.QUIZ — Все права защищены.</span>
+      <span>Сделано с запахом 100-го бензина.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
